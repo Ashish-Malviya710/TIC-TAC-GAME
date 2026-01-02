@@ -1,0 +1,72 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #cfffb3;
+  color: #3a5743;
+  text-align: center;
+}
+.game {
+  height: 80vh;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Tic {
+  height: 60vmin;
+  width: 60vmin;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+
+.box {
+     display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 18vmin;
+  width: 18vmin;
+  border: 1px solid #3a5743;
+  background-color: #ade25d;
+  border-radius: 14px;
+  box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+  font-size: 15vmin;
+  color: #14281D;
+}
+
+.reset{
+    height: 35px;
+    width: 120px;
+    font-size: 20px ;
+    border-radius: 5px;
+    border: 1px solid #3a5743;
+  background-color: rgb(32, 215, 218);
+  color: #3a5743;
+}
+.Newset{
+    margin-top: 20px;
+    height: 35px;
+    width: 120px;
+    font-size: 20px ;
+    border-radius: 5px;
+    border: 1px solid #3a5743;
+  background-color: rgb(32, 215, 218);
+  color: #3a5743;
+}
+
+.msg{
+    color: #d06131;
+    font-size: 95px;
+font-family: "Libre Baskerville", serif;
+}
+.hide{
+    display: none;
+}
